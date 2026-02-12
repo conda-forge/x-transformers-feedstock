@@ -12,7 +12,7 @@ source:
 
 build:
   noarch: python
-  number: 0
+  number: 1
   script: python -m pip install . -vv --no-deps --no-build-isolation 
 
 
@@ -20,7 +20,7 @@ requirements:
   host:
     - pip
     - pytest-runner
-    - python ${{ python_min }}
+    - python ${{ python_min }}.*
     - setuptools
     - wheel
   run:
@@ -36,12 +36,12 @@ tests:
     requirements:
       run:
         - pytest
-        - python ${{ python_min }}
+        - python ${{ python_min }}.*
     files:
       source:
         - tests/
   - python:
-      python_version: ${{ python_version }}
+      python_version: ${{ python_min }}.*
       imports:
         - x_transformers
 
