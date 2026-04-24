@@ -1,5 +1,5 @@
 context:
-  version: "1.42.11"
+  version: "2.16.1"
   python_min: 3.10
 
 package:
@@ -8,12 +8,12 @@ package:
 
 source:
   url: https://pypi.org/packages/source/x/x-transformers/x_transformers-${{ version }}.tar.gz
-  sha256: eb342ffc5b86193354f27dcdbfd3e13746dd102bf5ddffa21f3286fdc07bde0e
+  sha256: 50f73b36c9aea2499a4b95145f44611bfe3887397377425cf1c7b6c5d18578cb
 
 build:
   noarch: python
-  number: 1
-  script: python -m pip install . -vv --no-deps --no-build-isolation 
+  number: 0
+  script: python -m pip install . -vv --no-deps --no-build-isolation
 
 
 requirements:
